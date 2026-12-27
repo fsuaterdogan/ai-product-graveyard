@@ -1,0 +1,310 @@
+{
+ "table": [
+  {
+   "group": "hn_ai",
+   "n": 3104,
+   "indeterminate": 404,
+   "denom": 2700,
+   "dead": 1099,
+   "redirected": 178,
+   "alive": 1423,
+   "gone": 0.40703703703703703,
+   "gone_lo": 0.3886508918697903,
+   "gone_hi": 0.4256873348178971,
+   "not_independent": 0.472962962962963,
+   "ni_lo": 0.45418254993909474,
+   "ni_hi": 0.4918202012489577,
+   "indet_share": 0.13015463917525774
+  },
+  {
+   "group": "hn_control",
+   "n": 3068,
+   "indeterminate": 367,
+   "denom": 2701,
+   "dead": 965,
+   "redirected": 115,
+   "alive": 1621,
+   "gone": 0.3572750833024806,
+   "gone_lo": 0.33941775327673285,
+   "gone_hi": 0.3755378137175137,
+   "not_independent": 0.3998519067012218,
+   "ni_lo": 0.38153255830417904,
+   "ni_hi": 0.41845571892524686,
+   "indet_share": 0.1196219035202086
+  },
+  {
+   "group": "yc_ai",
+   "n": 374,
+   "indeterminate": 19,
+   "denom": 355,
+   "dead": 38,
+   "redirected": 28,
+   "alive": 289,
+   "gone": 0.10704225352112676,
+   "gone_lo": 0.07898531007479337,
+   "gone_hi": 0.1435125559273324,
+   "not_independent": 0.18591549295774648,
+   "ni_lo": 0.14888546275559145,
+   "ni_hi": 0.22967017924610766,
+   "indet_share": 0.05080213903743316
+  },
+  {
+   "group": "yc_other",
+   "n": 217,
+   "indeterminate": 10,
+   "denom": 207,
+   "dead": 11,
+   "redirected": 16,
+   "alive": 180,
+   "gone": 0.05314009661835749,
+   "gone_lo": 0.029928412522015925,
+   "gone_hi": 0.09263504802902531,
+   "not_independent": 0.13043478260869565,
+   "ni_lo": 0.09121337738770988,
+   "ni_hi": 0.18312288998693502,
+   "indet_share": 0.04608294930875576
+  },
+  {
+   "group": "yc_all",
+   "n": 591,
+   "indeterminate": 29,
+   "denom": 562,
+   "dead": 49,
+   "redirected": 44,
+   "alive": 469,
+   "gone": 0.08718861209964412,
+   "gone_lo": 0.06657827251769798,
+   "gone_hi": 0.11340404803008998,
+   "not_independent": 0.16548042704626334,
+   "ni_lo": 0.13704826068907017,
+   "ni_hi": 0.19845465423758557,
+   "indet_share": 0.049069373942470386
+  }
+ ],
+ "H2": {
+  "diff": 0.04976195373455644,
+  "ci90": [
+   0.02803746802606092,
+   0.07148643944305197
+  ],
+  "ci95": [
+   0.02387746012443412,
+   0.07564644734467876
+  ],
+  "p_tost": 0.4928094134227,
+  "z_diff_p": 0.0001645439651936087
+ },
+ "H3": {
+  "logpts": {
+   "OR": 0.8006212495641186,
+   "lo": 0.7568786041077579,
+   "hi": 0.8468919345517018,
+   "p": 8.69135552550716e-15
+  },
+  "ai": {
+   "OR": 1.212646510835927,
+   "lo": 1.0852908791463904,
+   "hi": 1.3549469441769781,
+   "p": 0.000659848538085953
+  }
+ },
+ "by_points": [
+  {
+   "band": "1\u20132",
+   "n": 2925,
+   "gone": 0.42153846153846153
+  },
+  {
+   "band": "3\u20135",
+   "n": 1226,
+   "gone": 0.3817292006525285
+  },
+  {
+   "band": "6\u201320",
+   "n": 779,
+   "gone": 0.30038510911424904
+  },
+  {
+   "band": "21\u2013100",
+   "n": 264,
+   "gone": 0.3446969696969697
+  },
+  {
+   "band": "100+",
+   "n": 207,
+   "gone": 0.18357487922705315
+  }
+ ],
+ "H4": {
+  "n": 562,
+  "web_gone": 49,
+  "yc_inactive": 26,
+  "gone_but_yc_active": 31,
+  "inactive_but_site_alive": 12,
+  "web_gone_not_inactive": 38,
+  "inactive_not_web_gone": 15,
+  "mcnemar_exact_p": 0.0021901868838920535,
+  "crosstab": {
+   "ALIVE": {
+    "Acquired": 4,
+    "Active": 453,
+    "Inactive": 12
+   },
+   "DEAD": {
+    "Acquired": 7,
+    "Active": 31,
+    "Inactive": 11
+   },
+   "REDIRECTED": {
+    "Acquired": 1,
+    "Active": 40,
+    "Inactive": 3
+   }
+  }
+ },
+ "reasons_ai": {
+  "dns": 711,
+  "http_404": 164,
+  "parked": 56,
+  "tls": 47,
+  "resold_unrelated": 27,
+  "http_503": 22,
+  "refused": 17,
+  "http_500": 11,
+  "host_placeholder": 7,
+  "http_502": 7,
+  "shutdown_notice": 6,
+  "http_402": 6,
+  "http_530": 5,
+  "http_521": 4,
+  "http_410": 3,
+  "http_525": 3,
+  "http_526": 2,
+  "http_520": 1
+ },
+ "reasons_all_hn": {
+  "dns": 1364,
+  "http_404": 299,
+  "parked": 103,
+  "tls": 74,
+  "resold_unrelated": 48,
+  "refused": 37,
+  "http_503": 36,
+  "http_500": 16,
+  "host_placeholder": 16,
+  "http_502": 15,
+  "shutdown_notice": 14,
+  "http_530": 13,
+  "http_402": 8,
+  "http_525": 7,
+  "http_410": 5,
+  "http_521": 4,
+  "http_526": 3,
+  "http_520": 2
+ },
+ "indet_reasons_ai": [
+  [
+   "empty_page",
+   128
+  ],
+  [
+   "bot_wall",
+   100
+  ],
+  [
+   "timeout",
+   78
+  ],
+  [
+   "ok",
+   20
+  ],
+  [
+   "http_0",
+   17
+  ],
+  [
+   "http_403",
+   15
+  ],
+  [
+   "http_429",
+   13
+  ],
+  [
+   "http_401",
+   11
+  ],
+  [
+   "http_409",
+   7
+  ],
+  [
+   "other_error",
+   5
+  ],
+  [
+   "dns",
+   3
+  ],
+  [
+   "off_domain",
+   2
+  ],
+  [
+   "http_402",
+   1
+  ],
+  [
+   "resold_unrelated",
+   1
+  ],
+  [
+   "http_500",
+   1
+  ],
+  [
+   "refused",
+   1
+  ],
+  [
+   "http_521",
+   1
+  ]
+ ],
+ "disagree_share_hn": 0.008425145819831496,
+ "by_month_ai": {
+  "1": 0.325,
+  "2": 0.339,
+  "3": 0.335,
+  "4": 0.433,
+  "5": 0.417,
+  "6": 0.493,
+  "7": 0.404,
+  "8": 0.389,
+  "9": 0.457,
+  "10": 0.427,
+  "11": 0.458,
+  "12": 0.368
+ },
+ "sensitivity": {
+  "hn_ai": {
+   "indet_all_dead": 0.4842139175257732,
+   "indet_all_alive": 0.3540592783505155,
+   "single_obs_dec27": 0.4129804205946338,
+   "possible_zombie_share_of_alive": 0.06605762473647224
+  },
+  "hn_control": {
+   "indet_all_dead": 0.43415906127770537,
+   "indet_all_alive": 0.31453715775749674,
+   "single_obs_dec27": 0.36218761318362913,
+   "possible_zombie_share_of_alive": 0.06971005552128316
+  }
+ },
+ "vantage_agreement_dec20": {
+  "n": 659,
+  "agree": 0.9833080424886191,
+  "actions_indet": 75,
+  "home_indet": 76
+ }
+}
