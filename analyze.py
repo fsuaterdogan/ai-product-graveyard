@@ -83,7 +83,9 @@ for _, r in s.iterrows():
                      page_title=(b or {}).get("title", "")[:120], text=(b or {}).get("text_sample", "")[:300],
                      home1=classify(oh[r.id], r.title + " " + r.text)[0] if r.id in oh else ""))
 df = pd.DataFrame(rows)
-df.to_csv("results_by_host.csv", index=False)
+# The published CSV leaves out "text" (a 300-character sample of each page's visible text):
+# it was used only for manual spot checks and can contain third-party content.
+df.drop(columns=["text"]).to_csv("results_by_host.csv", index=False)
 
 def wilson(k, n):
     lo, hi = proportion_confint(k, n, method="wilson"); return lo, hi

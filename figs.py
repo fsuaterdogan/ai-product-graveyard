@@ -51,6 +51,6 @@ ax.text(0.06,0.86,"THE AI PRODUCT GRAVEYARD",fontsize=13,color=OX,family="serif"
 ax.text(0.06,0.62,"4 in 10",fontsize=60,color=INK,family="serif")
 ax.text(0.06,0.47,"AI products launched on Show HN in 2024 are gone.",fontsize=15,color=INK,family="serif")
 ax.text(0.06,0.38,f"{T['hn_ai']['gone']*100:.1f}% of {T['hn_ai']['denom']:,} AI products vs {T['hn_control']['gone']*100:.1f}% of non-AI products launched the same days.",fontsize=10.5,color="#5e4b38",family="serif")
-ax.text(0.06,0.10,"Kanesh Research · pre-registered study · data and code open · kaneshresearch.com",fontsize=9.5,color="#5e4b38",family="serif")
+ax.text(0.06,0.10,"Kanesh Research · pre-registered study · data and code open · github.com/fsuaterdogan",fontsize=9.5,color="#5e4b38",family="serif")
 fig.savefig("paper/card.png",dpi=200,facecolor="#f4ecdb")
 print("ok")

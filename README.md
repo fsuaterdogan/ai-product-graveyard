@@ -1,3 +1,7 @@
+# The AI Product Graveyard
+Ferhat Suat Erdogan · fsuaterdogan@icloud.com
+Paper: paper/ai-product-graveyard.pdf · Pre-registration: commit 4ae71c2 (20 Dec 2026, 08:43 UTC)
+
 # The AI Product Graveyard — Kanesh Research
 
 What happened to the AI products launched in 2024? A pre-registered study using only public data.
